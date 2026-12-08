@@ -1,0 +1,33 @@
+{
+  "name": "Shattered-Realms",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:server": "pnpm --filter @shattered-realms/server dev",
+    "dev:client": "pnpm --filter @shattered-realms/client dev",
+    "dev:tools": "pnpm --filter @shattered-realms/dev-tools dev",
+    "dev": "concurrently -n SERVER,CLIENT,TOOLS -c blue,green,magenta \"pnpm dev:server\" \"pnpm dev:client\" \"pnpm dev:tools\"",
+    "build:server": "pnpm --filter @shattered-realms/server build",
+    "build:client": "pnpm --filter @shattered-realms/client build",
+    "build:tools": "pnpm --filter @shattered-realms/dev-tools build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier . --write",
+    "format:check": "prettier . --check"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.11",
+    "concurrently": "^10.1.0",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0"
+  }
+}

@@ -1,0 +1,1 @@
+export const INITIAL_PLAYER_OBSIDIAN = 50;
